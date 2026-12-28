@@ -17,7 +17,8 @@ https://github.com/Tirtstan/UIToolkit-MVVM.git#v1.0.0
 ## What Is Included
 
 - **`BindableViewModel`**: Base class implementing `INotifyBindablePropertyChanged` and `IDataSourceViewHashProvider` so Unity 6.7 bindings update on change instead of polling every frame.
-- **`PanelViewPresenter<TViewModel>`**: Thin presenter for Unity 6.7 `PanelRenderer` that owns ViewModel lifetime and re-binds `root.dataSource` across live UXML reloads. Automatically hooks into a sibling `UIToolkitViewHost` / `SentinalView` when `com.tirt.sentinal` / `com.tirt.sentinal.uitoolkit` are installed (via `versionDefines`).
+- **`PanelViewPresenter<TViewModel>`**: Thin presenter for Unity 6.7 `PanelRenderer` that owns ViewModel lifetime (disposing `IDisposable` ViewModels on destroy) and re-binds `root.dataSource` across live UXML reloads without duplicate `OnRootBound` calls.
+- **`SentinalPanelPresenter<TViewModel>`** *(optional bridge assembly)*: Automatically activates when `com.tirt.sentinal.uitoolkit` 8.x is installed, hooking `UIToolkitSentinalView` `RootReloaded`, `Opened`, and `Closed` events cleanly with zero `#if`s in core.
 - **`UssClassBinding`**: Custom `DataBinding` toggling a USS modifier class from a boolean ViewModel property (with optional `invert`).
 - **`OptionList<T>` & `OptionList.NumericRange(...)`**: Type-safe mapping between domain values (enums, presets, numeric ranges) and spinner/dropdown labels + indices, with optional nearest-match loading for off-grid saved values.
 - **`Skills~/uitoolkit-mvvm/SKILL.md`**: Concise architecture rules for coding agents working on Unity 6.7+ UI Toolkit screens.

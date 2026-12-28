@@ -5,7 +5,7 @@ description: Architecture and authoring guide for Unity 6.7+ UI Toolkit runtime 
 
 # Unity 6.7+ UI Toolkit Architecture & Data Binding
 
-Build Unity 6.7+ runtime UI with **native `Unity.Properties` Runtime Data Binding for state**, **direct C# event wiring for buttons/actions**, **self-contained `[UxmlElement]` controls**, and **thin `PanelViewPresenter<T>` components** on `PanelRenderer`.
+Build Unity 6.7+ runtime UI with **native `Unity.Properties` Runtime Data Binding for state**, **direct C# event wiring for buttons/actions**, **self-contained `[UxmlElement]` controls**, and **thin `PanelViewPresenter<T>` / `SentinalPanelPresenter<T>` components** on `PanelRenderer`.
 
 ## Core Rules
 

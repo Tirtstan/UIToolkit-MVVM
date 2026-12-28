@@ -1,26 +1,12 @@
 {
     "name": "tirt.uitoolkit.mvvm",
     "rootNamespace": "Tirt.UIToolkit.Mvvm",
-    "references": [
-        "tirt.sentinal",
-        "tirt.sentinal.UIToolkit"
-    ],
+    "references": [],
     "includePlatforms": [],
     "excludePlatforms": [],
     "allowUnsafeCode": false,
     "autoReferenced": true,
     "defineConstraints": [],
-    "versionDefines": [
-        {
-            "name": "com.tirt.sentinal",
-            "expression": "",
-            "define": "TIRT_SENTINAL"
-        },
-        {
-            "name": "com.tirt.sentinal.uitoolkit",
-            "expression": "",
-            "define": "TIRT_SENTINAL_UITOOLKIT"
-        }
-    ],
+    "versionDefines": [],
     "noEngineReferences": false
 }
