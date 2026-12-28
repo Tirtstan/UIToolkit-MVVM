@@ -1,0 +1,11 @@
+{
+    "name": "com.tirt.uitoolkit-mvvm",
+    "version": "1.0.0",
+    "displayName": "Tirt UI Toolkit MVVM",
+    "description": "Minimal Unity 6.7+ UI Toolkit Runtime Data Binding helpers: BindableViewModel, PanelViewPresenter, UssClassBinding, and type-safe OptionList.",
+    "unity": "6000.7",
+    "author": {
+        "name": "Tirt",
+        "url": "https://github.com/Tirtstan"
+    }
+}

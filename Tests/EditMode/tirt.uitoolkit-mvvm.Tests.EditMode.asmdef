@@ -1,0 +1,21 @@
+{
+    "name": "tirt.uitoolkit.mvvm.Tests.EditMode",
+    "rootNamespace": "Tirt.UIToolkit.Mvvm.Tests",
+    "references": [
+        "tirt.uitoolkit.mvvm"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false,
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ]
+}
