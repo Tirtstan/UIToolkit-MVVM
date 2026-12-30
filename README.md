@@ -2,7 +2,7 @@
 
 Minimal Unity 6.7+ UI Toolkit Runtime Data Binding helpers built on native `Unity.Properties`.
 
-**Philosophy:** Presenters never duplicate state — bind values declaratively in UXML (`<ui:DataBinding>`, `<mvvm:UssClassBinding>`) and wire button clicks directly in C# inside `OnRootBound`.
+**Philosophy:** Presenters never duplicate state; bind values declaratively in UXML (`<ui:DataBinding>`, `<mvvm:UssClassBinding>`) and wire button clicks directly in C# inside `OnRootBound`.
 
 ## Install
 
